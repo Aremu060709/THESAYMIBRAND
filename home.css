@@ -1,0 +1,361 @@
+.site-header {
+    background: rgb(92, 11, 92);
+}
+.site-header nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: white;
+    transition: white 0.3s ease;
+}
+nav a{
+    color: rgb(39, 38, 38);
+    text-decoration: none;
+
+}
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+.dropdown-menu{
+    background-color: #4b0082;
+    border: none;
+}
+.product-card{
+    position: relative;
+    overflow: hidden;
+}
+.moto{
+    background-image: url(images/file_0000000016107246bf2785bc33262ceb.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2rem;
+}
+.dropdown-item{
+    color: white;
+}
+.dropdown-item:hover{
+    background-color: #6a0dad;
+    color: white;
+}
+.card img{
+    height: 200px;
+}
+.card-body {
+    background: #7b2cbf;
+    padding: 1.5rem;
+}
+
+.card-body h5 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin: 0;
+    font-weight: 600;
+}
+    :root{
+    --bg: #fafaf8;
+    --accent: #d4af37;
+    --dark: #1a1a1a;
+    --muted: #6c757d;
+    --primary: #2e8b57;
+    --light-gold: #f5e6d3;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+.product-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: purple;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    z-index: 2;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.ph{
+    background-image: url(images/IMG-20260216-WA0089.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+}
+.product-badge[style*="background: #d4af37"] {
+    color: #1a1a1a !important;
+}
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    background: #fff;
+    padding: 1.5rem;
+}
+
+.card-body h5 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin: 0;
+    font-weight: 600;
+    color: #7b2cbf;
+}
+.price{
+    color: purple;
+    text-align: left;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+.price-tag {
+    color: var(--accent) !important;
+    font-weight: 700;
+    font-size: 1.5rem !important;
+}
+body{
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    color:#222;
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    line-height: 1.6;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+    transform: scale(1.05);
+}
+.mobile{
+    background: rgb(168, 9, 168);
+}
+.mobile a{
+    text-decoration: none;
+}
+.trust{
+    background-color: rgb(243, 224, 227);
+    padding: 10px 10px;
+    margin-bottom: 20px;
+}
+.card {
+    border: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.brand {
+    font-family: 'Great Vibes', cursive;
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: white;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: transform 0.3s ease;
+}
+.motto{
+    background-image: url(images/file_00000000ce387246b3e9d2e33ffd4d71.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 2rem;
+    min-height: 40vh;
+}
+.name{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
+h6{
+    color: white;
+    text-align: center;
+    font: 30px;
+    font: bolder;
+    font-family: 'Great Vibes', cursive;
+}
+.hero {
+    background: linear-gradient(135deg, rgb(75, 16, 75) 0%, rgba(45,45,45,0.95) 100%), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400"><defs><pattern id="pattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(212,175,55,0.03)" stroke-width="1"/></pattern></defs><rect width="1200" height="400" fill="url(%23pattern)"/></svg>');
+    color: #fff;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    margin: 10px auto;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(212,175,55,0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+.btn-primary, .btn-purple{
+border: 1px solid purple;
+    background-color: purple;
+}
+.btn-primary:hover, .btn-purple:hover{
+border: 1px solid purple;
+    background-color: purple;
+}
+.btn-purple{
+margin: 20px;
+}
+.btn a{
+    color: white;
+    text-decoration: none;
+}
+p{
+    color: white;
+    text-align: center;
+    font-size: large;
+}
+.brand:hover {
+    transform: scale(1.05);
+}
+
+.site-header nav a {
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    padding-bottom: 0.25rem;
+}
+
+.site-header nav a:hover {
+    color: white;
+}
+.footer{
+    background-color: purple;
+    text-align: center;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+.footer h5{
+    color: white;
+    font-weight: bolder;
+}
+.bi-whatsapp{
+    color: green;
+    border-color: white;
+    font-size: 30px;
+
+}
+.bi-instagram{
+    color: #e1306c;
+    font-size: 30px;
+}
+.bi-tiktok{
+    color: #010101;
+    font-size: 30px;
+}
+.explore{
+    background-image: url(images/file_0000000016107246bf2785bc33262ceb.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 10px;
+        padding: 2rem;
+    min-height: 40vh;
+}
+ul{
+    color: purple;
+    font-size: 20px;
+
+}
+.mission{
+    padding: 20px auto;
+}
+.contact-section{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+
+}
+.contact-card{
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    margin: 100px auto;
+}
+.contact-card h2{
+    color: #5a189a;
+    font-weight: 600;
+    font-family: 'Great Vibes', cursive;
+}
+.form-control:focus{
+    border-color: #7b2cbf;
+    box-shadow: 0 0 0 0.2rem rgba(123, 44, 191, 0.25);
+}
+.form-control{
+    border-radius: 12px;
+    padding: 12px;
+}
+.contact-btn{
+    background: #7b2cbf;
+    color: white;
+    border-radius: 30px;
+    padding: 10px;
+    transition: 0.3s;
+    border: none;
+}
+.contact-btn:hover{
+    background: #5a189a;
+    transform: scale(1.03);
+}
+.whatsapp-btn{
+    background-color: #25d366;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+.whatsapp-btn:hover{
+    transform: scale(1.05);
+}
+.social-icons i{
+    font-size: 22px;
+    margin: 0 12px;
+    color: #7b2cbf;
+    transition: 0.3s;
+}
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+.social-icons i:hover{
+    color: #5a189a;
+    transform: scale(1.2);
+}
+@media (max-width:767px){
+  .card-img-top{height:180px}
+  .brand{font-size:1.25rem}
+  .vision{font-size:0.85rem; padding: 0.75rem 1rem;}
+  .hero{padding: 2rem 1rem !important;}
+  .hero h1{font-size: 1.75rem;}
+  .about{padding: 1.5rem 1rem;}
+  .about b{font-size: 1.2rem;}
+  .product-card{margin-bottom: 1rem;}
+}
+
+@media (min-width:1200px){
+  .card-img-top{height:260px}
+}
